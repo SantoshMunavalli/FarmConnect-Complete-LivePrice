@@ -1,0 +1,14 @@
+# Java / Maven
+backend/target/
+*.class
+
+# Python
+ai-service/.venv/
+__pycache__/
+*.py[cod]
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
